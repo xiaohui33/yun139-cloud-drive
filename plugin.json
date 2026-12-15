@@ -1,0 +1,8 @@
+{
+  "id": "yun139-cloud-drive",
+  "name": "China Mobile Cloud Drive (yun139)",
+  "version": "1.0.0",
+  "entry": {"backend": "main.py"},
+  "sdk": {"version": "1.0.0", "capabilities": ["tools", "logging"], "secrets": ["token"]},
+  "description": "Connect China Mobile Cloud Drive (yun.139.com) to QwenPaw: list, find, mkdir, upload with SHA-256 round-trip verification, download and private download links. Stdlib only, zero dependencies."
+}

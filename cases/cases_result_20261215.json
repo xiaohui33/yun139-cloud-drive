@@ -1,0 +1,41 @@
+{
+  "case3_find_folder": "1 hit(s) for 'yun139-plugin-test' under / (depth<=1, 10 folder(s) scanned)\nfolder            0  FgTl36JkeAJ-tM8azlKZNdJJTanTangsf  //yun139-plugin-test",
+  "case1_upload": {
+    "fileId": "FkvjZTO9zfgEo6V4FU4pM3oGSxNCs83WB",
+    "fileName": "case1_roundtrip_20261215003848.bin",
+    "size": 300000,
+    "sha256": "ddcbf64e186fa1e0d23e793a83a8de53055923047b77bfc1e9bb9980a044f6a0"
+  },
+  "case1_ls": "file         300000  FkvjZTO9zfgEo6V4FU4pM3oGSxNCs83WB  /yun139-plugin-test/case1_roundtrip_20261215003848.bin\nfile         300000  FhqrN5kn_GMYtekqRGXpEdZXA0HoKfxNG  /yun139-plugin-test/case1_roundtrip_20261215_083800.bin\nfile       24000000  FtGeLoSdpEnx-MfLKYn5EUqcNlj1k6Rn8  /yun139-plugin-test/case2_large.bin\nfile         300000  FhYxXk3_5gx_lgvNPtv9GDpbmSg88eYif  /yun139-plugin-test/case1_roundtrip_20261215_082736.bin\nfile         300000  FpSEeJq1q0Z2Oo08ADKhBibZLA7ru6tod  /yun139-plugin-test/case1_roundtrip.bin",
+  "case1_download": {
+    "dest": "/run/csi/mount-root/nas/4079184d856ecc166ed19d4887083405/workspaces/default/tmp_plugin/case1_back.bin",
+    "size": 300000,
+    "sha256": "ddcbf64e186fa1e0d23e793a83a8de53055923047b77bfc1e9bb9980a044f6a0",
+    "fileId": "FkvjZTO9zfgEo6V4FU4pM3oGSxNCs83WB"
+  },
+  "case1_match": true,
+  "case2_upload": {
+    "fileId": "FnYOLrNk0RYnqel6yFk5Cz47pljCatE4J",
+    "fileName": "case2_large_20261215003848.bin",
+    "size": 24000000,
+    "sha256": "03cc28f2f39e90e904e83a39eb52a2e8b1fdad77cd046e0bf96242020a28b8fe"
+  },
+  "case2_download": {
+    "dest": "/run/csi/mount-root/nas/4079184d856ecc166ed19d4887083405/workspaces/default/tmp_plugin/case2_back.bin",
+    "size": 24000000,
+    "sha256": "03cc28f2f39e90e904e83a39eb52a2e8b1fdad77cd046e0bf96242020a28b8fe",
+    "fileId": "FnYOLrNk0RYnqel6yFk5Cz47pljCatE4J"
+  },
+  "case2_match": true,
+  "case2_dedup": {
+    "exist": true,
+    "fileId": "FkvjZTO9zfgEo6V4FU4pM3oGSxNCs83WB",
+    "fileName": "case1_roundtrip_20261215003848.bin",
+    "size": 300000,
+    "sha256": "ddcbf64e186fa1e0d23e793a83a8de53055923047b77bfc1e9bb9980a044f6a0"
+  },
+  "case3_find": "4 hit(s) for 'case1_roundtrip' under /yun139-plugin-test (depth<=1, 1 folder(s) scanned)\nfile         300000  FkvjZTO9zfgEo6V4FU4pM3oGSxNCs83WB  /yun139-plugin-test/case1_roundtrip_20261215003848.bin\nfile         300000  FhqrN5kn_GMYtekqRGXpEdZXA0HoKfxNG  /yun139-plugin-test/case1_roundtrip_20261215_083800.bin\nfile         300000  FhYxXk3_5gx_lgvNPtv9GDpbmSg88eYif  /yun139-plugin-test/case1_roundtrip_20261215_082736.bin\nfile         300000  FpSEeJq1q0Z2Oo08ADKhBibZLA7ru6tod  /yun139-plugin-test/case1_roundtrip.bin",
+  "case3_link_head": "https://ykj-eos-wx2-01.eos-wuxi-3.cmecloud.cn/a52457382ef540...",
+  "case3_anon_sha": "ddcbf64e186fa1e0d23e793a83a8de53055923047b77bfc1e9bb9980a044f6a0",
+  "case3_match": true
+}
